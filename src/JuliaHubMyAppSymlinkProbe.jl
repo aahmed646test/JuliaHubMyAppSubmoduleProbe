@@ -1,4 +1,4 @@
-module W5SafeApp
+module JuliaHubMyAppSymlinkProbe
 
 greeting() = "W5_SAFE_APP"
 
