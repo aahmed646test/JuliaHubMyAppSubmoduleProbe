@@ -1,0 +1,3 @@
+[submodule "ext/SafeSubmodule"]
+	path = ext/SafeSubmodule
+	url = https://github.com/aahmed646test/JuliaHubMyAppPackagingLab.git
